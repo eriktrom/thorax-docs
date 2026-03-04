@@ -2,7 +2,7 @@
   "name": "thorax-docs",
   "version": "0.0.1",
   "dependencies": {
-    "underscore": "1.4.2",
+    "underscore": "1.13.8",
     "async": "0.2.9",
     "static": "~2.0.0",
     "grunt": "latest",
